@@ -1,0 +1,456 @@
+{
+ "cells": {
+  "pilotbar1-a|sparse|homog|0.15|0.05": {
+   "budget": 4798.25,
+   "material": 3.0,
+   "n": 8,
+   "null": 0.0,
+   "weak": 0.0
+  },
+  "pilotbar1-a|sparse|homog|0.15|0.1": {
+   "budget": 4797.75,
+   "material": 0.5,
+   "n": 8,
+   "null": 0.0,
+   "weak": 0.0
+  },
+  "pilotbar1-a|sparse|homog|0.15|0.2": {
+   "budget": 3005.0,
+   "material": 0.0,
+   "n": 8,
+   "null": 0.0,
+   "weak": 0.0
+  },
+  "pilotbar1-a|sparse|homog|0.20|0.05": {
+   "budget": 4796.875,
+   "material": 3.0,
+   "n": 8,
+   "null": 0.0,
+   "weak": 0.0
+  },
+  "pilotbar1-a|sparse|homog|0.20|0.1": {
+   "budget": 3963.0,
+   "material": 3.0,
+   "n": 8,
+   "null": 0.0,
+   "weak": 0.0
+  },
+  "pilotbar1-a|sparse|homog|0.20|0.2": {
+   "budget": 4798.625,
+   "material": 0.0,
+   "n": 8,
+   "null": 0.0,
+   "weak": 0.0
+  },
+  "pilotbar1-a|sparse|mild|0.15|0.05": {
+   "budget": 4798.375,
+   "material": 2.875,
+   "n": 8,
+   "null": 0.0,
+   "weak": 0.0
+  },
+  "pilotbar1-a|sparse|mild|0.15|0.1": {
+   "budget": 4797.125,
+   "material": 1.0,
+   "n": 8,
+   "null": 0.0,
+   "weak": 0.0
+  },
+  "pilotbar1-a|sparse|mild|0.15|0.2": {
+   "budget": 3785.25,
+   "material": 0.0,
+   "n": 8,
+   "null": 0.0,
+   "weak": 0.0
+  },
+  "pilotbar1-a|sparse|mild|0.20|0.05": {
+   "budget": 4762.5,
+   "material": 2.875,
+   "n": 8,
+   "null": 0.0,
+   "weak": 0.0
+  },
+  "pilotbar1-a|sparse|mild|0.20|0.1": {
+   "budget": 4119.0,
+   "material": 2.75,
+   "n": 8,
+   "null": 0.0,
+   "weak": 0.0
+  },
+  "pilotbar1-a|sparse|mild|0.20|0.2": {
+   "budget": 4753.0,
+   "material": 0.0,
+   "n": 8,
+   "null": 0.0,
+   "weak": 0.0
+  },
+  "pilotbar1-a|sparse|strong|0.15|0.05": {
+   "budget": 4798.75,
+   "material": 2.0,
+   "n": 8,
+   "null": 0.0,
+   "weak": 0.0
+  },
+  "pilotbar1-a|sparse|strong|0.15|0.1": {
+   "budget": 4797.25,
+   "material": 0.625,
+   "n": 8,
+   "null": 0.0,
+   "weak": 0.0
+  },
+  "pilotbar1-a|sparse|strong|0.15|0.2": {
+   "budget": 2996.5,
+   "material": 0.0,
+   "n": 8,
+   "null": 0.0,
+   "weak": 0.0
+  },
+  "pilotbar1-a|sparse|strong|0.20|0.05": {
+   "budget": 4798.125,
+   "material": 3.0,
+   "n": 8,
+   "null": 0.0,
+   "weak": 0.125
+  },
+  "pilotbar1-a|sparse|strong|0.20|0.1": {
+   "budget": 4286.625,
+   "material": 3.0,
+   "n": 8,
+   "null": 0.0,
+   "weak": 0.0
+  },
+  "pilotbar1-a|sparse|strong|0.20|0.2": {
+   "budget": 4799.375,
+   "material": 0.125,
+   "n": 8,
+   "null": 0.0,
+   "weak": 0.0
+  },
+  "pilotbar1-b|sparse|homog|0.15|0.05": {
+   "budget": 4797.875,
+   "material": 2.625,
+   "n": 8,
+   "null": 0.0,
+   "weak": 0.0
+  },
+  "pilotbar1-b|sparse|homog|0.15|0.1": {
+   "budget": 4799.0,
+   "material": 1.125,
+   "n": 8,
+   "null": 0.0,
+   "weak": 0.0
+  },
+  "pilotbar1-b|sparse|homog|0.15|0.2": {
+   "budget": 2972.0,
+   "material": 0.0,
+   "n": 8,
+   "null": 0.0,
+   "weak": 0.0
+  },
+  "pilotbar1-b|sparse|homog|0.20|0.05": {
+   "budget": 4708.75,
+   "material": 3.0,
+   "n": 8,
+   "null": 0.0,
+   "weak": 0.0
+  },
+  "pilotbar1-b|sparse|homog|0.20|0.1": {
+   "budget": 3917.0,
+   "material": 2.875,
+   "n": 8,
+   "null": 0.0,
+   "weak": 0.0
+  },
+  "pilotbar1-b|sparse|homog|0.20|0.2": {
+   "budget": 4799.625,
+   "material": 0.0,
+   "n": 8,
+   "null": 0.0,
+   "weak": 0.0
+  },
+  "pilotbar1-b|sparse|mild|0.15|0.05": {
+   "budget": 4796.625,
+   "material": 2.625,
+   "n": 8,
+   "null": 0.0,
+   "weak": 0.125
+  },
+  "pilotbar1-b|sparse|mild|0.15|0.1": {
+   "budget": 4767.625,
+   "material": 1.375,
+   "n": 8,
+   "null": 0.0,
+   "weak": 0.0
+  },
+  "pilotbar1-b|sparse|mild|0.15|0.2": {
+   "budget": 3215.625,
+   "material": 0.0,
+   "n": 8,
+   "null": 0.0,
+   "weak": 0.0
+  },
+  "pilotbar1-b|sparse|mild|0.20|0.05": {
+   "budget": 4798.125,
+   "material": 3.0,
+   "n": 8,
+   "null": 0.0,
+   "weak": 0.0
+  },
+  "pilotbar1-b|sparse|mild|0.20|0.1": {
+   "budget": 3796.0,
+   "material": 3.0,
+   "n": 8,
+   "null": 0.0,
+   "weak": 0.0
+  },
+  "pilotbar1-b|sparse|mild|0.20|0.2": {
+   "budget": 4799.25,
+   "material": 0.0,
+   "n": 8,
+   "null": 0.0,
+   "weak": 0.0
+  },
+  "pilotbar1-b|sparse|strong|0.15|0.05": {
+   "budget": 4798.75,
+   "material": 2.75,
+   "n": 8,
+   "null": 0.0,
+   "weak": 0.25
+  },
+  "pilotbar1-b|sparse|strong|0.15|0.1": {
+   "budget": 4691.375,
+   "material": 1.25,
+   "n": 8,
+   "null": 0.0,
+   "weak": 0.0
+  },
+  "pilotbar1-b|sparse|strong|0.15|0.2": {
+   "budget": 4060.125,
+   "material": 0.0,
+   "n": 8,
+   "null": 0.0,
+   "weak": 0.0
+  },
+  "pilotbar1-b|sparse|strong|0.20|0.05": {
+   "budget": 4797.375,
+   "material": 3.0,
+   "n": 8,
+   "null": 0.0,
+   "weak": 0.0
+  },
+  "pilotbar1-b|sparse|strong|0.20|0.1": {
+   "budget": 4430.375,
+   "material": 2.75,
+   "n": 8,
+   "null": 0.0,
+   "weak": 0.0
+  },
+  "pilotbar1-b|sparse|strong|0.20|0.2": {
+   "budget": 4797.875,
+   "material": 0.0,
+   "n": 8,
+   "null": 0.0,
+   "weak": 0.0
+  }
+ },
+ "design": {
+  "K": 40,
+  "bars": [
+   0.05,
+   0.1,
+   0.2
+  ],
+  "cap": 4800,
+  "deltas": [
+   0.15,
+   0.2
+  ],
+  "gate_z": 2.2414,
+  "loadings": {
+   "homog": [
+    1.0,
+    1.0
+   ],
+   "mild": [
+    0.5,
+    1.5
+   ],
+   "strong": [
+    0.0,
+    2.0
+   ]
+  },
+  "principal_bar": 0.1,
+  "salts": [
+   "pilotbar1-a",
+   "pilotbar1-b"
+  ],
+  "selection_budget": 2880,
+  "strong": 3,
+  "weak": 10,
+  "weak_effect": 0.04,
+  "worlds_per_cell": 8
+ },
+ "engine_sha256": {
+  "cain/bar1/run.py": "fbd0474cd8ec5643bb21d35689569da32b2dedda14aecd5a1548321a13cbb7d4",
+  "cain/ctd/run.py": "3418d7b262f040b5f461b811fd6cba8db993bc46d1d07329436708940aa4e372",
+  "cain/dg7/run.py": "9fd5dcdfad03db3b5ee2baca1c1008db1fdb5d4eab0ad9a900d0430de0c20bf7",
+  "cain/sia5/run.py": "1dce9df86f54349b25daeb00ad5d79e43ddf5e3066de3289832c4d48215c68aa",
+  "cain/sia6/run.py": "614104f61e4bd243d88090ae5a33a5aac8d9b747cf15b7bc8179d56316de1c87"
+ },
+ "external_review": "NOT_OBTAINED",
+ "generated_at": "2026-11-30T17:36:36Z",
+ "governance": {
+  "attested": false,
+  "chain_ok": true,
+  "duplicate_refused": true,
+  "entries": 37,
+  "no_authority": true,
+  "pubkey_ed25519": "d7c9138c27e2101436117afdda016160215b625c9715d16b44948152274d1acc",
+  "tamper_detected": true
+ },
+ "headline": {
+  "budget": {
+   "pilotbar1-a": {
+    "0.05": 4792.145833333333,
+    "0.1": 4460.125,
+    "0.2": 4022.9583333333335
+   },
+   "pilotbar1-b": {
+    "0.05": 4782.916666666667,
+    "0.1": 4400.229166666667,
+    "0.2": 4107.416666666667
+   }
+  },
+  "material": {
+   "pilotbar1-a": {
+    "0.05": 2.7916666666666665,
+    "0.1": 1.8125,
+    "0.2": 0.020833333333333332
+   },
+   "pilotbar1-b": {
+    "0.05": 2.8333333333333335,
+    "0.1": 2.0625,
+    "0.2": 0.0
+   }
+  },
+  "null": {
+   "pilotbar1-a": {
+    "0.05": 0.0,
+    "0.1": 0.0,
+    "0.2": 0.0
+   },
+   "pilotbar1-b": {
+    "0.05": 0.0,
+    "0.1": 0.0,
+    "0.2": 0.0
+   }
+  },
+  "weak": {
+   "pilotbar1-a": {
+    "0.05": 0.020833333333333332,
+    "0.1": 0.0,
+    "0.2": 0.0
+   },
+   "pilotbar1-b": {
+    "0.05": 0.0625,
+    "0.1": 0.0,
+    "0.2": 0.0
+   }
+  }
+ },
+ "hypotheses": {
+  "H1_an_over_declared_bar_destroys_material": {
+   "claim": "bar 0.20: material <= 0.10 and <= material(0.10) - 1.00",
+   "supported": true,
+   "values": [
+    0.020833333333333332,
+    1.8125
+   ]
+  },
+  "H2_an_under_declared_bar_barely_admits_weak": {
+   "claim": "bar 0.05: weak <= 0.25 per world and material >= material(0.10) - 0.05",
+   "material": [
+    2.7916666666666665,
+    1.8125
+   ],
+   "supported": true,
+   "weak": 0.020833333333333332
+  },
+  "H3_the_declared_bar_is_safe_at_010": {
+   "claim": "bar 0.10: weak <= 0.10 and null <= 0.05 per world",
+   "null": 0.0,
+   "supported": true,
+   "weak": 0.0
+  },
+  "H4_material_rises_monotonically_as_the_bar_falls": {
+   "claim": "material(0.05) >= material(0.10) >= material(0.20), at least one strict",
+   "supported": true,
+   "values": [
+    2.7916666666666665,
+    1.8125,
+    0.020833333333333332
+   ]
+  },
+  "H5_replication": {
+   "claim": "H1-H4 repeat on the second salt",
+   "supported": true
+  }
+ },
+ "hypotheses_salt2": {
+  "H1_an_over_declared_bar_destroys_material": {
+   "claim": "bar 0.20: material <= 0.10 and <= material(0.10) - 1.00",
+   "supported": true,
+   "values": [
+    0.0,
+    2.0625
+   ]
+  },
+  "H2_an_under_declared_bar_barely_admits_weak": {
+   "claim": "bar 0.05: weak <= 0.25 per world and material >= material(0.10) - 0.05",
+   "material": [
+    2.8333333333333335,
+    2.0625
+   ],
+   "supported": true,
+   "weak": 0.0625
+  },
+  "H3_the_declared_bar_is_safe_at_010": {
+   "claim": "bar 0.10: weak <= 0.10 and null <= 0.05 per world",
+   "null": 0.0,
+   "supported": true,
+   "weak": 0.0
+  },
+  "H4_material_rises_monotonically_as_the_bar_falls": {
+   "claim": "material(0.05) >= material(0.10) >= material(0.20), at least one strict",
+   "supported": true,
+   "values": [
+    2.8333333333333335,
+    2.0625,
+    0.0
+   ]
+  },
+  "H5_replication": {
+   "claim": "H1-H4 repeat on the second salt",
+   "supported": false
+  }
+ },
+ "hypotheses_supported": 5,
+ "hypotheses_total": 5,
+ "limits": [
+  "simulated single-factor world; CTD engine imported unchanged with only SESOI changed",
+  "the weak effect is a single value (0.04) below a 0.10 principal bar; other weak levels and other bars untested",
+  "scoring is against the principal's 0.10 bar, not the declared bar",
+  "one host; two salts; no external reviewer"
+ ],
+ "model_calls": 0,
+ "pilot": true,
+ "prereg_sha256": null,
+ "schema": "cain42.bar1.report.v1",
+ "sealed": false,
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "BAR-1",
+ "title": "The asymmetry of a wrong SESOI: an over-declared bar destroys discoveries, an under-declared one barely admits weak candidates",
+ "verdict": "SESOI_ASYMMETRY_MAPPED",
+ "wall_seconds": 28.868
+}

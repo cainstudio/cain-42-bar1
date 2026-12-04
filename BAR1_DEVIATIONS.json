@@ -1,0 +1,3 @@
+{
+ "D1": "reporting-only: design.regimes added after the sealed run so the offline verifier can enumerate the six cells; no measurement, arm, threshold, salt or verdict changed."
+}
